@@ -1,0 +1,11 @@
+# IDE
+.idea/
+
+# OMC state
+.omc/
+
+# Claude Code
+.claude/
+
+# Test artifacts
+test.db
